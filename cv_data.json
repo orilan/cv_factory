@@ -298,7 +298,7 @@
     },
     {
       "id": "res-08",
-      "period": "2025–present",
+      "period": "2025–",
       "tags": [
         "518",
         "korea",
@@ -496,6 +496,39 @@
         "title": "Theoriegeleiteter Aufbau geisteswissenschaftlicher Daten: Der Fall des Korpus offizieller 5·18-Gedenkreden",
         "journal": "Minjujuuiwa Inkkwon",
         "volume": "Bd.26 Nr.2"
+      }
+    },
+    {
+      "id": "pub-13",
+      "year": "2026",
+      "status": "forthcoming",
+      "type": "chapter",
+      "tags": [
+        "518",
+        "memory",
+        "korea",
+        "world-heritage"
+      ],
+      "ko": {
+        "author": "정성윤",
+        "title": "기억의 대기실: 5·18은 언제 세계의 기억이 되는가",
+        "collection": "제목 미정",
+        "publisher": "전남대학교 5·18연구소 연구총서",
+        "note": "출판 예정"
+      },
+      "en": {
+        "author": "Sungyoun Chung",
+        "title": "Waiting Room of Memory: When Does 5·18 Become a World Memory?",
+        "collection": "Title TBD",
+        "publisher": "May 18th Institute Research Series, Chonnam National University",
+        "note": "forthcoming"
+      },
+      "de": {
+        "author": "Sungyoun Chung",
+        "title": "Wartezimmer der Erinnerung: Wann wird 5·18 zur Welterin­nerung?",
+        "collection": "Titel TBD",
+        "publisher": "Forschungsreihe des Mai-18-Instituts, Chonnam National University",
+        "note": "in Vorbereitung"
       }
     },
     {
@@ -821,19 +854,19 @@
       ],
       "confirmed": false,
       "ko": {
-        "title": "보편적 기억이 실패할 때: 5.18과 위안부 문제로 보는 한국의 공적 기억 구성",
+        "title": "5.18과 위안부 문제로 보는 한국의 공적 기억 구성",
         "event": "동아시아 국제학술회의",
         "location": "삿포로대학, 삿포로",
         "date": "2026.9.11–12."
       },
       "en": {
-        "title": "When Universal Memory Fails: Two Configurations of Confronting the Past — 5.18 and the Japanese Military \"Comfort Women\" Issue",
+        "title": "Constructing Korea's Public Memory: 5·18 and the Japanese Military 'Comfort Women' Issue",
         "event": "East Asian International Academic Conference",
         "location": "Sapporo University, Sapporo",
         "date": "11–12 Sep 2026"
       },
       "de": {
-        "title": "When Universal Memory Fails: Two Configurations of Confronting the Past — 5.18 and the Japanese Military \"Comfort Women\" Issue",
+        "title": "Die Konstruktion des öffentlichen Gedächtnisses in Korea: 5·18 und die Frage der japanischen Militär-'Trostfrauen'",
         "event": "Internationale Ostasien-Konferenz",
         "location": "Universität Sapporo, Sapporo",
         "date": "11.–12. Sep. 2026"
@@ -1021,6 +1054,27 @@
   ],
   "translations": [
     {
+      "id": "tra-04",
+      "year": "2027",
+      "direction": "en→ko",
+      "original_author": "Avery Gordon",
+      "original_title": "Ghostly Matters",
+      "status": "forthcoming",
+      "tags": [
+        "memory",
+        "cultural-studies"
+      ],
+      "ko": {
+        "publisher": "현실문화"
+      },
+      "en": {
+        "publisher": "Hyeonsil Munhwa"
+      },
+      "de": {
+        "publisher": "Hyeonsil Munhwa"
+      }
+    },
+    {
       "id": "tra-01",
       "year": "2027",
       "status": "forthcoming",
@@ -1097,27 +1151,6 @@
       },
       "de": {
         "publisher": "Korea Democracy Foundation"
-      }
-    },
-    {
-      "id": "tra-04",
-      "year": "2027",
-      "direction": "en→ko",
-      "original_author": "Avery Gordon",
-      "original_title": "Ghostly Matters",
-      "status": "forthcoming",
-      "tags": [
-        "memory",
-        "cultural-studies"
-      ],
-      "ko": {
-        "publisher": "현실문화"
-      },
-      "en": {
-        "publisher": "Hyeonsil Munhwa"
-      },
-      "de": {
-        "publisher": "Hyeonsil Munhwa"
       }
     }
   ],
@@ -1388,6 +1421,33 @@
   },
   "discussants": [
     {
+      "id": "dis-02",
+      "year": "2026",
+      "tags": [
+        "korea",
+        "gender-studies",
+        "history"
+      ],
+      "ko": {
+        "title": "토론자",
+        "event": "젠더평화학 관점으로 보는 일본군'위안부' 문제",
+        "location": "동북아역사재단",
+        "date": "2026.12.15."
+      },
+      "en": {
+        "title": "Discussant",
+        "event": "The Issue of Japanese Military 'Comfort Women' from the Perspective of Gender Peace Studies",
+        "location": "Northeast Asian History Foundation",
+        "date": "15 Dec 2026"
+      },
+      "de": {
+        "title": "Diskutant",
+        "event": "Das Problem der japanischen Militär-'Trostfrauen' aus der Perspektive der Geschlechterfriedensforschung",
+        "location": "Stiftung für ostasiatische Geschichte",
+        "date": "15. Dez. 2026"
+      }
+    },
+    {
       "id": "dis-01",
       "year": "2026",
       "tags": [
@@ -1412,6 +1472,33 @@
         "event": "Gemeinsame Herbstkonferenz der Honam·Jeju-Forschungsinstitute 2026 \"Kalter Krieg, Frieden, Demokratie und Koexistenz in Ostasien\"",
         "location": "Sunchon National University",
         "date": "16. Okt. 2026"
+      }
+    },
+    {
+      "id": "dis-03",
+      "year": "2025",
+      "tags": [
+        "korea",
+        "democracy",
+        "history"
+      ],
+      "ko": {
+        "title": "토론자",
+        "event": "2025 민주연구단체협의회 콜로키움",
+        "location": "민주화운동기념사업회",
+        "date": "2025.11.28."
+      },
+      "en": {
+        "title": "Discussant",
+        "event": "2025 Democratic Research Organizations Council Colloquium",
+        "location": "Korea Democracy Foundation",
+        "date": "28 Nov 2025"
+      },
+      "de": {
+        "title": "Diskutant",
+        "event": "2025 Kolloquium des Rates demokratischer Forschungsorganisationen",
+        "location": "Korea Democracy Foundation",
+        "date": "28. Nov. 2025"
       }
     }
   ]
