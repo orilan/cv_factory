@@ -114,8 +114,8 @@
       "ko": {
         "degree": "공동석사학위과정 (한국, 일본, 독일)",
         "field": "TEACH (Transnational European and East Asian Culture and History)",
-        "institution": "고려대학교 · 쓰쿠바대학교 · 본대학교",
-        "location": "서울·쓰쿠바·본"
+        "institution": "고려대학교 · 츠쿠바대학교 · 본대학교",
+        "location": "서울·츠쿠바·본"
       },
       "en": {
         "degree": "Joint Master's Degree Program (Korea, Japan, Germany)",
@@ -159,35 +159,8 @@
   ],
   "research": [
     {
-      "id": "res-07",
-      "period": "2026",
-      "tags": [
-        "518",
-        "korea",
-        "history"
-      ],
-      "ko": {
-        "title": "5·18 구술 채록 용역 참여",
-        "role": "",
-        "institution": "전남대학교 5·18연구소, 옛전남도청복원추진단 발주",
-        "date": ""
-      },
-      "en": {
-        "title": "Participation in 5·18 Oral History Documentation Project",
-        "role": "",
-        "institution": "May 18th Institute, Chonnam National University; commissioned by Restoration Committee of Former South Jeolla Provincial Hall",
-        "date": ""
-      },
-      "de": {
-        "title": "Teilnahme am 5·18-Oral-History-Dokumentationsprojekt",
-        "role": "",
-        "institution": "Mai-18-Institut, Chonnam National University; beauftragt vom Restaurierungskomitee der ehemaligen Südjeolla-Provinzhalle",
-        "date": ""
-      }
-    },
-    {
       "id": "res-00",
-      "period": "2026",
+      "period": "2026–",
       "tags": [
         "518",
         "korea",
@@ -213,87 +186,30 @@
       }
     },
     {
-      "id": "res-01",
+      "id": "res-07",
       "period": "2026",
       "tags": [
         "518",
         "korea",
-        "memory",
-        "comparative-studies"
+        "history"
       ],
       "ko": {
-        "title": "제3회 '소년이 온다' 프로그램(영문명 K-Democracy on the Road) 기획 및 운영",
+        "title": "5·18 구술 채록 용역 참여",
         "role": "",
-        "institution": "전남대학교 5·18연구소 주최, 광주",
-        "date": "2026.5.15."
+        "institution": "전남대학교 5·18연구소, 옛전남도청복원추진단 발주",
+        "date": ""
       },
       "en": {
-        "title": "3rd 'Human Acts' Program (K-Democracy on the Road): Planning and Management",
+        "title": "Participation in 5·18 Oral History Documentation Project",
         "role": "",
-        "institution": "Organized by May 18th Institute, Chonnam National University, Gwangju",
-        "date": "15 May 2026"
+        "institution": "May 18th Institute, Chonnam National University; commissioned by Restoration Committee of Former South Jeolla Provincial Hall",
+        "date": ""
       },
       "de": {
-        "title": "3. 'Human Acts'-Programm (K-Democracy on the Road): Planung und Durchführung",
+        "title": "Teilnahme am 5·18-Oral-History-Dokumentationsprojekt",
         "role": "",
-        "institution": "Veranstaltet vom Mai-18-Institut, Chonnam National University, Gwangju",
-        "date": "15. Mai 2026"
-      }
-    },
-    {
-      "id": "res-02",
-      "period": "2026",
-      "tags": [
-        "518",
-        "korea",
-        "memory",
-        "transitional-justice"
-      ],
-      "ko": {
-        "title": "5·18 민주화운동 제46주년 기념 학술대회 젠더 세션·사회비판 세션 기획",
-        "role": "",
-        "institution": "전남대학교 5·18연구소 주최, 광주",
-        "date": "2026.5.21–22."
-      },
-      "en": {
-        "title": "Organization of Gender Session and Social Critique Session, 46th Anniversary Academic Conference on the 5·18 Democratization Movement",
-        "role": "",
-        "institution": "Organized by May 18th Institute, Chonnam National University, Gwangju",
-        "date": "21–22 May 2026"
-      },
-      "de": {
-        "title": "Organisation der Gender-Sektion und der Sozialkritikssektion, 46. Jahrestagung zur 5·18-Demokratisierungsbewegung",
-        "role": "",
-        "institution": "Veranstaltet vom Mai-18-Institut, Chonnam National University, Gwangju",
-        "date": "21.–22. Mai 2026"
-      }
-    },
-    {
-      "id": "res-03",
-      "period": "2026",
-      "tags": [
-        "history",
-        "comparative-studies",
-        "korea",
-        "japan"
-      ],
-      "ko": {
-        "title": "국제학술대회 East Asian Student and Youth Movements in Comparative Perspective 운영 참여",
-        "role": "",
-        "institution": "전남대학교 5·18연구소 주최, 광주",
-        "date": "2026.5.18–19."
-      },
-      "en": {
-        "title": "Staff, International Symposium: East Asian Student and Youth Movements in Comparative Perspective",
-        "role": "",
-        "institution": "Organized by May 18th Institute, Chonnam National University, Gwangju",
-        "date": "18–19 May 2026"
-      },
-      "de": {
-        "title": "Mitarbeit, Internationales Symposium: East Asian Student and Youth Movements in Comparative Perspective",
-        "role": "",
-        "institution": "Veranstaltet vom Mai-18-Institut, Chonnam National University, Gwangju",
-        "date": "18.–19. Mai 2026"
+        "institution": "Mai-18-Institut, Chonnam National University; beauftragt vom Restaurierungskomitee der ehemaligen Südjeolla-Provinzhalle",
+        "date": ""
       }
     },
     {
@@ -404,6 +320,214 @@
       }
     }
   ],
+  "institute_work": [
+    {
+      "id": "inst-01",
+      "period": "2026",
+      "tags": [
+        "korea",
+        "518",
+        "democracy"
+      ],
+      "ko": {
+        "title": "전남대학교 앵커사업 3-1 유니시티즌십 구축 (민주, 평화) 기획 및 참여",
+        "institution": "전남대학교 5·18연구소",
+        "date": "2026. 8–12."
+      },
+      "en": {
+        "title": "Planning and Participation, CNU Anchor Project 3-1: Building Uni-Citizenship (Democracy, Peace)",
+        "institution": "May 18th Institute, Chonnam National University",
+        "date": "Aug–Dec 2026"
+      },
+      "de": {
+        "title": "Planung und Mitwirkung, CNU-Ankerprojekt 3-1: Aufbau von Uni-Citizenship (Demokratie, Frieden)",
+        "institution": "Mai-18-Institut, Chonnam National University",
+        "date": "Aug.–Dez. 2026"
+      }
+    },
+    {
+      "id": "inst-02",
+      "period": "2026",
+      "tags": [
+        "korea",
+        "democracy",
+        "518"
+      ],
+      "ko": {
+        "title": "'(가칭) K-민주주의 전당' 사업 예비 조사",
+        "institution": "전남대학교 5·18연구소",
+        "date": "2026. 6–11."
+      },
+      "en": {
+        "title": "Preliminary Research for the '(Provisional) K-Democracy Hall' Project",
+        "institution": "May 18th Institute, Chonnam National University",
+        "date": "Jun–Nov 2026"
+      },
+      "de": {
+        "title": "Voruntersuchung zum Projekt '(Arbeitstitel) K-Democracy Hall'",
+        "institution": "Mai-18-Institut, Chonnam National University",
+        "date": "Jun.–Nov. 2026"
+      }
+    },
+    {
+      "id": "inst-03",
+      "period": "2026",
+      "tags": [
+        "korea",
+        "education"
+      ],
+      "ko": {
+        "title": "전남대학교 글로컬사업 해외NGO활동가 현장탐방 강연 및 참여",
+        "institution": "전남대학교 5·18연구소",
+        "date": "2026. 10–11."
+      },
+      "en": {
+        "title": "Lecture and Participation, CNU Glocal Project: Field Visit Program for Overseas NGO Activists",
+        "institution": "May 18th Institute, Chonnam National University",
+        "date": "Oct–Nov 2026"
+      },
+      "de": {
+        "title": "Vortrag und Mitwirkung, CNU-Glocal-Projekt: Feldbesuch für ausländische NGO-Aktivisten",
+        "institution": "Mai-18-Institut, Chonnam National University",
+        "date": "Okt.–Nov. 2026"
+      }
+    },
+    {
+      "id": "inst-04",
+      "period": "2026",
+      "tags": [
+        "korea",
+        "518",
+        "media"
+      ],
+      "ko": {
+        "title": "글로벌광주방송(GGN) '소년의 길을 걷다' 프로그램 현장 진행",
+        "institution": "전남대학교 5·18연구소",
+        "date": "2026. 11. 14."
+      },
+      "en": {
+        "title": "On-Site Host, Global Gwangju Network (GGN) Program 'Walking the Boy's Path'",
+        "institution": "May 18th Institute, Chonnam National University",
+        "date": "14 Nov 2026"
+      },
+      "de": {
+        "title": "Vor-Ort-Moderation, Global Gwangju Network (GGN): Programm 'Den Weg des Jungen gehen'",
+        "institution": "Mai-18-Institut, Chonnam National University",
+        "date": "14. Nov. 2026"
+      }
+    },
+    {
+      "id": "res-00",
+      "period": "2026–",
+      "tags": [
+        "518",
+        "korea",
+        "memory"
+      ],
+      "ko": {
+        "title": "학술지 『민주주의와 인권』 편집간사",
+        "role": "",
+        "institution": "전남대학교 5·18연구소",
+        "date": ""
+      },
+      "en": {
+        "title": "Editorial Secretary, Journal Democracy and Human Rights",
+        "role": "",
+        "institution": "May 18th Institute, Chonnam National University",
+        "date": ""
+      },
+      "de": {
+        "title": "Redaktionssekretär, Zeitschrift Demokratie und Menschenrechte",
+        "role": "",
+        "institution": "Mai-18-Institut, Chonnam National University",
+        "date": ""
+      }
+    },
+    {
+      "id": "res-01",
+      "period": "2026",
+      "tags": [
+        "518",
+        "korea",
+        "memory",
+        "comparative-studies"
+      ],
+      "ko": {
+        "title": "제3회 '소년이 온다' 프로그램(영문명 K-Democracy on the Road) 기획 및 운영",
+        "role": "",
+        "institution": "전남대학교 5·18연구소 주최, 광주",
+        "date": "2026.5.15."
+      },
+      "en": {
+        "title": "3rd 'Human Acts' Program (K-Democracy on the Road): Planning and Management",
+        "role": "",
+        "institution": "Organized by May 18th Institute, Chonnam National University, Gwangju",
+        "date": "15 May 2026"
+      },
+      "de": {
+        "title": "3. 'Human Acts'-Programm (K-Democracy on the Road): Planung und Durchführung",
+        "role": "",
+        "institution": "Veranstaltet vom Mai-18-Institut, Chonnam National University, Gwangju",
+        "date": "15. Mai 2026"
+      }
+    },
+    {
+      "id": "res-02",
+      "period": "2026",
+      "tags": [
+        "518",
+        "korea",
+        "memory",
+        "transitional-justice"
+      ],
+      "ko": {
+        "title": "5·18 민주화운동 제46주년 기념 학술대회 젠더 세션·사회비판 세션 기획",
+        "role": "",
+        "institution": "전남대학교 5·18연구소 주최, 광주",
+        "date": "2026.5.21–22."
+      },
+      "en": {
+        "title": "Organization of Gender Session and Social Critique Session, 46th Anniversary Academic Conference on the 5·18 Democratization Movement",
+        "role": "",
+        "institution": "Organized by May 18th Institute, Chonnam National University, Gwangju",
+        "date": "21–22 May 2026"
+      },
+      "de": {
+        "title": "Organisation der Gender-Sektion und der Sozialkritikssektion, 46. Jahrestagung zur 5·18-Demokratisierungsbewegung",
+        "role": "",
+        "institution": "Veranstaltet vom Mai-18-Institut, Chonnam National University, Gwangju",
+        "date": "21.–22. Mai 2026"
+      }
+    },
+    {
+      "id": "res-03",
+      "period": "2026",
+      "tags": [
+        "history",
+        "comparative-studies",
+        "korea",
+        "japan"
+      ],
+      "ko": {
+        "title": "국제학술대회 East Asian Student and Youth Movements in Comparative Perspective 운영 참여",
+        "role": "",
+        "institution": "전남대학교 5·18연구소 주최, 광주",
+        "date": "2026.5.18–19."
+      },
+      "en": {
+        "title": "Staff, International Symposium: East Asian Student and Youth Movements in Comparative Perspective",
+        "role": "",
+        "institution": "Organized by May 18th Institute, Chonnam National University, Gwangju",
+        "date": "18–19 May 2026"
+      },
+      "de": {
+        "title": "Mitarbeit, Internationales Symposium: East Asian Student and Youth Movements in Comparative Perspective",
+        "role": "",
+        "institution": "Veranstaltet vom Mai-18-Institut, Chonnam National University, Gwangju",
+        "date": "18.–19. Mai 2026"
+      }
+    }
+  ],
   "publications": [
     {
       "id": "pub-00",
@@ -502,7 +626,7 @@
       "id": "pub-13",
       "year": "2026",
       "status": "forthcoming",
-      "type": "chapter",
+      "type": "book-chapter",
       "tags": [
         "518",
         "memory",
@@ -627,7 +751,7 @@
     },
     {
       "id": "pub-06",
-      "type": "journal",
+      "type": "magazine",
       "year": "2021",
       "status": "published",
       "tags": [
