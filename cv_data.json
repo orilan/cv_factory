@@ -979,21 +979,21 @@
       "confirmed": false,
       "ko": {
         "title": "5.18과 위안부 문제로 보는 한국의 공적 기억 구성",
-        "event": "동아시아 국제학술회의",
-        "location": "삿포로대학, 삿포로",
-        "date": "2026.9.11–12."
+        "event": "2026 동아시아국제평화학술회의",
+        "location": "홋카이도대학, 삿포로",
+        "date": "2026.9.12."
       },
       "en": {
         "title": "Constructing Korea's Public Memory: 5·18 and the Japanese Military 'Comfort Women' Issue",
-        "event": "East Asian International Academic Conference",
-        "location": "Sapporo University, Sapporo",
-        "date": "11–12 Sep 2026"
+        "event": "2026 East Asia International Peace Studies Conference",
+        "location": "Hokkaido University, Sapporo",
+        "date": "12 Sep 2026"
       },
       "de": {
         "title": "Die Konstruktion des öffentlichen Gedächtnisses in Korea: 5·18 und die Frage der japanischen Militär-'Trostfrauen'",
-        "event": "Internationale Ostasien-Konferenz",
-        "location": "Universität Sapporo, Sapporo",
-        "date": "11.–12. Sep. 2026"
+        "event": "Internationale Konferenz für Friedensforschung in Ostasien 2026",
+        "location": "Universität Hokkaido, Sapporo",
+        "date": "12. Sep. 2026"
       }
     },
     {
@@ -1042,18 +1042,21 @@
       "confirmed": false,
       "ko": {
         "title": "아카이브로 읽는 번역된 몸: 독일에서의 한국 무용과 이애주",
-        "event": "이애주춤아카이브 오픈 기념 학술토론회",
-        "date": "2026.5.7."
+        "event": "이애주춤아카이브 개관 기념 학술토론회",
+        "date": "2026.5.7.",
+        "location": "대학로 예술가의 집, 서울"
       },
       "en": {
         "title": "The Translated Body Read through the Archive: Korean Dance in Germany and Lee Ae-ju",
-        "event": "Academic Symposium for the Opening of the Lee Ae-ju Dance Archive",
-        "date": "7 May 2026"
+        "event": "Academic Symposium Commemorating the Opening of the Lee Ae-ju Dance Archive",
+        "date": "7 May 2026",
+        "location": "Artists' House, Daehangno, Seoul"
       },
       "de": {
         "title": "Der übersetzte Körper im Archiv: Koreanischer Tanz in Deutschland und Lee Ae-ju",
         "event": "Wissenschaftliches Symposium zur Eröffnung des Lee Ae-ju Tanzarchivs",
-        "date": "7. Mai 2026"
+        "date": "7. Mai 2026",
+        "location": "Künstlerhaus Daehangno, Seoul"
       }
     },
     {
